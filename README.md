@@ -35,9 +35,10 @@ The training dataset contains **175,341 records**, excluding the header.
 
 ## Project Structure
 
-```text
 CyberThreat-Analytics/
 │
+├── Project-Report.pdf
+│  
 ├── Exports/
 │   ├── traffic.csv
 │   ├── categories.csv
@@ -53,11 +54,10 @@ CyberThreat-Analytics/
 │
 ├── PowerBI/
 │   └── big data.pbix
+│   └── dashboard.png
 │
-├── Screenshots/
 │
 └── README.md
-```
 
 ## Key Results
 
