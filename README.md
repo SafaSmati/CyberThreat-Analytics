@@ -88,7 +88,7 @@ CyberThreat-Analytics/
 5. **Visualization:** Export analytical results and build a Power BI dashboard.
 
 ## Author
-
+**Mariem Marhag**
 **Safa Smati**  
 Business Intelligence Student  
 École Supérieure d'Économie Numérique (ESEN)  
