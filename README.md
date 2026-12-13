@@ -87,6 +87,21 @@ CyberThreat-Analytics/
 4. **Execution Plan:** Use EXPLAIN to examine the query execution plan and demonstrate MapReduce processing.
 5. **Visualization:** Export analytical results and build a Power BI dashboard.
 
+## Project Documentation
+
+The complete project report is available in PDF format in the `Documentation/` folder.
+
+It includes:
+- Hadoop environment configuration and setup.
+- HDFS commands and dataset storage.
+- Hive database and external table creation.
+- HiveQL queries and analytical results.
+- Data export and preparation for Power BI.
+- MapReduce execution plan analysis using EXPLAIN.
+- Screenshots documenting the implementation steps and results.
+
+**The report provides a detailed overview of the practical implementation, supported by screenshots captured in the Ubuntu virtual machine.**
+
 ## Author
 **Mariem Marhag**
 **Safa Smati**  
